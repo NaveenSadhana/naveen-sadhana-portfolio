@@ -7,7 +7,7 @@
       name="description"
       content="Portfolio of Naveen Sadhana, Web Application Developer and Senior Cloud Engineer with 10+ years of experience building Java, cloud, and API-based solutions."
     >
-    <meta name="theme-color" content="#f6f7f5">
+    <meta name="theme-color" content="#0e1422">
     <title>Naveen Sadhana | Web Application Developer</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -23,6 +23,7 @@
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#work">Work</a>
+          <a href="#impact">Impact</a>
           <a href="#experience">Experience</a>
           <a href="#about">About</a>
           <a class="nav-profile" href="https://www.linkedin.com/in/naveen-sadhana/" target="_blank" rel="noopener noreferrer">
@@ -34,15 +35,27 @@
 
     <main id="main">
       <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <svg class="hero-network" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
+          <g class="network-lines">
+            <path d="M75 202 186 112 326 172 421 68 548 155 674 78 798 176 914 110 939 280 831 367 710 294 594 409 472 304 332 391 212 285 75 330Z"/>
+            <path d="M75 202 212 285 186 112 421 68 326 172 472 304 548 155 710 294 674 78 914 110 798 176 939 280 710 294 831 367 594 409 472 304 332 391 212 285 326 172 548 155 798 176 710 294 472 304 212 285 75 330"/>
+          </g>
+          <g class="network-nodes">
+            <circle cx="75" cy="202" r="7"/><circle cx="186" cy="112" r="8"/><circle cx="326" cy="172" r="7"/><circle cx="421" cy="68" r="8"/>
+            <circle cx="548" cy="155" r="7"/><circle cx="674" cy="78" r="8"/><circle cx="798" cy="176" r="7"/><circle cx="914" cy="110" r="7"/>
+            <circle cx="939" cy="280" r="7"/><circle cx="831" cy="367" r="8"/><circle cx="710" cy="294" r="7"/><circle cx="594" cy="409" r="7"/>
+            <circle cx="472" cy="304" r="8"/><circle cx="332" cy="391" r="7"/><circle cx="212" cy="285" r="8"/><circle cx="75" cy="330" r="7"/>
+          </g>
+        </svg>
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Web Application Developer · Senior Cloud Engineer</p>
             <h1 id="hero-title">Naveen Sadhana</h1>
-            <p class="hero-statement">Building web applications and cloud-backed services.</p>
+            <p class="hero-statement">Building applications.<br><span>Making an impact.</span></p>
             <p class="hero-description">
               I am a Web Application Developer and Senior Cloud Engineer with 10+ years
-              of experience. I build Java-based applications, API integrations, and
-              data-processing services for enterprise workflows.
+              of experience turning complex requirements into resilient Java applications,
+              cloud services, and APIs that make a difference.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
@@ -52,8 +65,8 @@
           </div>
           <aside class="hero-card" aria-label="Professional snapshot">
             <div class="hero-card-top">
-              <span class="card-label">PROFILE SNAPSHOT</span>
-              <span class="card-index">01 / 04</span>
+              <span class="card-label">ENGINEERING PROFILE</span>
+              <span class="card-index">01 / 06</span>
             </div>
             <p class="experience-number">10+<span> years</span></p>
             <p class="experience-caption">of professional software engineering experience</p>
@@ -92,12 +105,13 @@
           <div class="work-grid">
             <article class="work-card work-card-featured">
               <div class="work-card-meta"><span>01</span><span>HPE</span></div>
-              <div class="work-icon" aria-hidden="true">DEV</div>
-              <h3>Software development &amp; automation</h3>
+              <div class="work-icon" aria-hidden="true">01</div>
+              <h3>Cloud-native application development</h3>
               <p>
-                Evaluate technical solutions against customer requirements and
-                integrate AI automation into development, testing, and design.
+                Build Java and Spring Boot microservices and REST APIs for
+                production systems, from system design through delivery.
               </p>
+              <p class="role-detail">Work across Kubernetes, MySQL, Cassandra, and Elasticsearch; mentor engineers and improve development workflows.</p>
               <ul class="tag-list" aria-label="Related skills">
                 <li>Software design</li>
                 <li>AI automation</li>
@@ -109,9 +123,10 @@
               <div class="work-icon work-icon-light" aria-hidden="true">LEAD</div>
               <h3>Technical leadership</h3>
               <p>
-                Led team delivery, mentored developers, reviewed code, and
-                helped resolve complex technical challenges.
+                Led a seven-person team, mentored developers, and guided
+                delivery through design and code reviews.
               </p>
+              <p class="role-detail">Improved observability and optimized build configurations, reducing Docker image space by 20%.</p>
               <ul class="tag-list" aria-label="Related skills">
                 <li>Mentoring</li>
                 <li>Code reviews</li>
@@ -123,13 +138,29 @@
               <div class="work-icon work-icon-light" aria-hidden="true">API</div>
               <h3>Backend &amp; API development</h3>
               <p>
-                Developed modular, API-centric infrastructure and reusable components;
-                contributed to backend design and improved legacy code.
+                Developed modular, API-centric infrastructure and helped split
+                a monolith into three independent services.
               </p>
+              <p class="role-detail">Built distributed caching with JGroups and Kubernetes and led a database migration to Amazon RDS.</p>
               <ul class="tag-list" aria-label="Related skills">
                 <li>Java</li>
                 <li>REST APIs</li>
                 <li>Cloud</li>
+              </ul>
+            </article>
+            <article class="work-card">
+              <div class="work-card-meta"><span>04</span><span>Rakuten</span></div>
+              <div class="work-icon work-icon-light" aria-hidden="true">04</div>
+              <h3>Modernization &amp; quality</h3>
+              <p>
+                Translated requirements into scalable solutions and integrated
+                third-party components into applications.
+              </p>
+              <p class="role-detail">Refactored legacy code, mentored engineers, and strengthened unit and automated test coverage.</p>
+              <ul class="tag-list" aria-label="Related skills">
+                <li>Modernization</li>
+                <li>Integration</li>
+                <li>Mentoring</li>
               </ul>
             </article>
           </div>
@@ -142,6 +173,38 @@
             >
               Browse my GitHub projects <span aria-hidden="true">↗</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell section-impact" id="impact" aria-labelledby="impact-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE DIFFERENCE IS IN THE DETAILS</p>
+              <h2 id="impact-title">Work that moves<br>the needle<span class="heading-dot">.</span></h2>
+            </div>
+            <p class="section-intro">A few outcomes from building, improving, and leading enterprise applications.</p>
+          </div>
+          <div class="impact-grid">
+            <article class="impact-card">
+              <p class="impact-number">30% <span>less</span></p>
+              <h3>caching costs</h3>
+              <p>Built distributed caching with JGroups and Kubernetes.</p>
+              <p class="impact-source">JPMorgan Chase</p>
+            </article>
+            <article class="impact-card">
+              <p class="impact-number">25% <span>more</span></p>
+              <h3>data processing efficiency</h3>
+              <p>Led an Amazon RDS migration and optimized processing.</p>
+              <p class="impact-source">JPMorgan Chase</p>
+            </article>
+            <article class="impact-card">
+              <p class="impact-number">20% <span>less</span></p>
+              <h3>Docker image space</h3>
+              <p>Separated application logic and configuration to optimize builds.</p>
+              <p class="impact-source">IBS Software</p>
+            </article>
           </div>
         </div>
       </section>
@@ -189,6 +252,9 @@
             <li>Kubernetes</li>
             <li>PostgreSQL</li>
             <li>MySQL</li>
+            <li>Cassandra</li>
+            <li>Elasticsearch</li>
+            <li>Docker</li>
             <li>Couchbase</li>
             <li>JPA / Hibernate</li>
             <li>JUnit</li>
@@ -217,16 +283,16 @@
               <div class="timeline-role">
                 <h3>Senior Cloud Engineer</h3>
                 <p>Hewlett Packard Enterprise (HPE)</p>
-                <p class="role-summary">Collaborated on software design, evaluated technical solutions, and integrated AI automation into development workflows.</p>
+                <p class="role-summary">Built Spring Boot microservices and cloud-native solutions, worked with MySQL, Cassandra, and Elasticsearch, and mentored engineers.</p>
               </div>
             </li>
             <li class="timeline-item">
               <span class="timeline-marker" aria-hidden="true"></span>
-              <div class="timeline-date">Sep 2024 – Mar 2025 <span>Bengaluru</span></div>
+              <div class="timeline-date">Aug 2024 – Mar 2025 <span>Bengaluru</span></div>
               <div class="timeline-role">
                 <h3>Lead Software Engineer</h3>
                 <p>IBS Software</p>
-                <p class="role-summary">Guided developers, reviewed code, participated in design reviews, and supported project delivery.</p>
+                <p class="role-summary">Led a seven-person team, improved observability, and reduced Docker image space by optimizing build configuration.</p>
               </div>
             </li>
             <li class="timeline-item">
@@ -235,7 +301,7 @@
               <div class="timeline-role">
                 <h3>Software Engineer 3</h3>
                 <p>JPMorgan Chase Bank</p>
-                <p class="role-summary">Built reusable components and API-centric infrastructure, designed backend features, and refactored legacy code.</p>
+                <p class="role-summary">Built API-centric infrastructure, split a monolith into services, developed distributed caching, and led an Amazon RDS migration.</p>
               </div>
             </li>
             <li class="timeline-item">
@@ -260,7 +326,7 @@
               <span class="timeline-marker" aria-hidden="true"></span>
               <div class="timeline-date">Jan 2016 – Aug 2018 <span>Bengaluru</span></div>
               <div class="timeline-role">
-                <h3>Software Engineer</h3>
+                <h3>Associate Consultant</h3>
                 <p>Capgemini</p>
                 <p class="role-summary">Developed solutions with engineering and testing teams and integrated third-party components.</p>
               </div>

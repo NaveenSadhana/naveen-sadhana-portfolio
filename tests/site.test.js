@@ -38,6 +38,26 @@ test('portfolio links to Naveen’s public GitHub repositories', () => {
   assert.match(html, /Browse my GitHub projects/);
 });
 
+test('portfolio showcases measurable career achievements from the CV', () => {
+  assert.match(html, /30%[\s\S]*?caching costs[\s\S]*?JPMorgan Chase/i);
+  assert.match(html, /25%[\s\S]*?data processing efficiency[\s\S]*?JPMorgan Chase/i);
+  assert.match(html, /20%[\s\S]*?Docker image[\s\S]*?IBS Software/i);
+});
+
+test('portfolio includes the earlier career roles and cloud engineering details from the CV', () => {
+  assert.match(html, /Associate Consultant/);
+  assert.match(html, /JGroups/);
+  assert.match(html, /Cassandra/);
+});
+
+test('role highlights describe specific contributions across earlier and current roles', () => {
+  const highlights = html.match(/<section[^>]*id="work"[\s\S]*?<\/section>/)[0];
+  assert.match(highlights, /Spring Boot microservices/i);
+  assert.match(highlights, /seven-person team/i);
+  assert.match(highlights, /three independent services/i);
+  assert.match(highlights, /Rakuten[\s\S]*?third-party/i);
+});
+
 test('portfolio supports printing and responsive layouts', () => {
   assert.match(html, /id="print-cv"/);
   assert.match(html, /src="script\.js"/);
