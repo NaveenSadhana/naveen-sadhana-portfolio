@@ -23,6 +23,11 @@ test('portfolio links to the supplied public profile', () => {
   assert.match(html, /https:\/\/bold\.pro\/my\/s-naveen/);
 });
 
+test('portfolio links to Naveen’s public GitHub repositories', () => {
+  assert.match(html, /href="https:\/\/github\.com\/NaveenSadhana\?tab=repositories"/);
+  assert.match(html, /Browse my GitHub projects/);
+});
+
 test('portfolio supports printing and responsive layouts', () => {
   assert.match(html, /id="print-cv"/);
   assert.match(html, /src="script\.js"/);

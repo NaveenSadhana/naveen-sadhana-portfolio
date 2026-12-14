@@ -403,6 +403,12 @@ h2 {
   gap: 18px;
 }
 
+.work-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
 .work-card {
   position: relative;
   min-height: 320px;
