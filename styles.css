@@ -633,6 +633,13 @@ h2 {
   font-size: 13px;
 }
 
+.timeline-role .role-summary {
+  max-width: 620px;
+  margin-top: 8px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
 .section-education {
   background: #eef1ef;
 }

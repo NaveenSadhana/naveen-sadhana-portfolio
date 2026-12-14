@@ -19,8 +19,18 @@ test('portfolio provides work, skills, experience, education, and contact sectio
   }
 });
 
-test('portfolio links to the supplied public profile', () => {
-  assert.match(html, /https:\/\/bold\.pro\/my\/s-naveen/);
+test('portfolio positions Naveen as a web application developer', () => {
+  assert.match(html, /Web Application Developer/);
+  assert.match(html, /Senior Cloud Engineer/);
+  assert.match(html, /https:\/\/www\.linkedin\.com\/in\/naveen-sadhana\/?/);
+});
+
+test('portfolio highlights role contributions without project-specific details or a QA badge', () => {
+  assert.match(html, /Role highlights/);
+  assert.match(html, /API-centric infrastructure/);
+  assert.doesNotMatch(html, /Parts as a Service|PASS/);
+  assert.doesNotMatch(html, /Automotive data processing platform/);
+  assert.doesNotMatch(html, /aria-hidden="true">QA<\/div>/);
 });
 
 test('portfolio links to Naveen’s public GitHub repositories', () => {
