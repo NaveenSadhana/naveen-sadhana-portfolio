@@ -44,3 +44,8 @@ test('portfolio supports printing and responsive layouts', () => {
   assert.match(css, /@media\s+print/);
   assert.match(css, /@media\s+\(max-width:/);
 });
+
+test('animations respect reduced-motion preferences', () => {
+  assert.match(css, /@keyframes\s+rise-in/);
+  assert.match(css, /@media\s+\(prefers-reduced-motion:\s*reduce\)[\s\S]*?animation:\s*none\s*!important/);
+});

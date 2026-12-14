@@ -121,6 +121,28 @@ button:focus-visible {
   transition: color 160ms ease;
 }
 
+.site-nav a {
+  position: relative;
+}
+
+.site-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  height: 2px;
+  background: var(--accent);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
 .site-nav a:hover,
 .footer-content > a:last-child:hover {
   color: var(--accent);
@@ -249,7 +271,32 @@ h1 {
   font-size: 13px;
   font-weight: 650;
   text-decoration: none;
-  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease,
+    transform 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) {
+  .button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgb(16 41 59 / 14%);
+  }
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button span,
+.text-link span {
+  display: inline-block;
+  transition: transform 180ms ease;
+}
+
+.button:hover span,
+.button:focus-visible span,
+.text-link:hover span,
+.text-link:focus-visible span {
+  transform: translate(3px, -2px);
 }
 
 .button-primary {
@@ -419,8 +466,8 @@ h2 {
 }
 
 .work-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 28px rgb(23 42 58 / 7%);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 34px rgb(23 42 58 / 12%);
 }
 
 .work-card-featured {
@@ -458,6 +505,15 @@ h2 {
 .work-icon-light {
   border-color: #d7dfdf;
   color: var(--navy);
+}
+
+.work-icon {
+  transition: transform 200ms ease, border-color 200ms ease;
+}
+
+.work-card:hover .work-icon {
+  border-color: var(--accent);
+  transform: rotate(-8deg) scale(1.08);
 }
 
 .work-card h3 {
@@ -558,6 +614,60 @@ h2 {
   background: #fbfcfb;
   color: var(--ink-soft);
   font-size: 12px;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+@media (hover: hover) {
+  .skills-list li:hover {
+    border-color: var(--accent);
+    background: #f9f4ed;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0.6;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes halo-breathe {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy {
+    animation: rise-in 650ms ease-out both;
+  }
+
+  .hero-card {
+    animation: rise-in 800ms ease-out both;
+  }
+
+  .hero::before {
+    animation: halo-breathe 7s ease-in-out infinite;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-heading,
+    .about-grid > div,
+    .education-grid > *,
+    .timeline-item {
+      animation: rise-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
 }
 
 .section-experience {
@@ -888,10 +998,18 @@ h2 {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+    animation: none !important;
   }
 }
 
 @media print {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
   :root {
     --paper: #fff;
     --white: #fff;
